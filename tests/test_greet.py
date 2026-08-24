@@ -12,3 +12,7 @@ def test_greet_with_name():
 
 def test_greet_without_name():
     assert greet("") == "Hello, stranger!"
+
+
+def test_greet_with_full_name():
+    assert greet("Ada Lovelace") == "Hello, Ada Lovelace!"
